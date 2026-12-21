@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>الرئيسية | دليل فعاليات الجامعة الافتراضية</title>
+    <!-- Bootstrap RTL عبر CDN + خط Cairo -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="assets/css/styles.css" rel="stylesheet" />
+  </head>
+  <body data-page="home">
+    <header>
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="index.html"
+            >دليل الفعاليات<span class="logo">SVU</span></a
+          >
+          <button
+            class="navbar-toggler bg-light"
+            data-bs-toggle="collapse"
+            data-bs-target="#nav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item">
+                <a class="nav-link active" href="index.html">الرئيسية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="events.html">كل الفعاليات</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">عن الدليل</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">اتصل بنا</a>
+              </li>
+            </ul>
+            <button id="darkBtn" class="btn btn-outline-light btn-sm">
+              🌙 الوضع الداكن
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="container my-4">
+      <section class="hero rounded mb-4 text-center">
+        <h1>اكتشف ما يحدث في جامعتك</h1>
+        <p>فعاليات ثقافية ورياضية وموسيقية وعائلية في مكان واحد.</p>
+      </section>
+      <section class="mb-5">
+        <h2 class="mb-3">فعاليات بارزة هذا الأسبوع</h2>
+        <div id="hl" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner rounded" id="slides"></div>
+          <button
+            class="carousel-control-prev"
+            data-bs-target="#hl"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button
+            class="carousel-control-next"
+            data-bs-target="#hl"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </section>
+      <section class="mb-5">
+        <h2 class="mb-3">تصنيفات سريعة</h2>
+        <div id="cats"></div>
+      </section>
+      <section>
+        <h2 class="mb-3">أحدث الفعاليات</h2>
+        <div class="row g-4" id="latest"></div>
+        <div class="text-center mt-4">
+          <a href="events.html" class="btn btn-outline-primary"
+            >عرض كل الفعاليات</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <h5>تواصل معنا</h5>
+            <p>events@virtual-uni.example<br />+963 11 000 0000</p>
+            <div class="border border-warning rounded p-2 mt-2">
+              <b>فريق العمل (WP1):</b>
+              <!-- كل عضو في سطر مستقل. <bdi> يعزل النص الإنكليزي والأرقام فلا يتبدل ترتيبها داخل الصفحة العربية -->
+              <ul class="list-unstyled mb-0">
+                <li>
+                  الاسم: <bdi>Busher Quwidi</bdi> &nbsp;|&nbsp; ID:
+                  <bdi>busher_217216</bdi>
+                </li>
+                <li>
+                  الاسم: <bdi>Student Name 2</bdi> &nbsp;|&nbsp; الرقم:
+                  <bdi>000000</bdi>
+                </li>
+                <li>
+                  الاسم: <bdi>Student Name 3</bdi> &nbsp;|&nbsp; الرقم:
+                  <bdi>000000</bdi>
+                </li>
+                <li>
+                  الاسم: <bdi>Student Name 4</bdi> &nbsp;|&nbsp; الرقم:
+                  <bdi>000000</bdi>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <h5>تابعنا</h5>
+            <a href="#">فيسبوك</a> · <a href="#">إنستغرام</a> ·
+            <a href="#">يوتيوب</a>
+            <p class="mt-3 small">
+              © 2026 دليل فعاليات الجامعة الافتراضية. جميع الحقوق محفوظة.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <button id="topBtn" class="btn btn-warning">⬆</button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

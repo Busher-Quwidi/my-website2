@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>عن الدليل | دليل فعاليات الجامعة الافتراضية</title>
+    <!-- Bootstrap RTL عبر CDN + خط Cairo -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="assets/css/styles.css" rel="stylesheet" />
+  </head>
+  <body data-page="about">
+    <header>
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="index.html"
+            >دليل الفعاليات<span class="logo">SVU</span></a
+          >
+          <button
+            class="navbar-toggler bg-light"
+            data-bs-toggle="collapse"
+            data-bs-target="#nav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">الرئيسية</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="events.html">كل الفعاليات</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="about.html">عن الدليل</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">اتصل بنا</a>
+              </li>
+            </ul>
+            <button id="darkBtn" class="btn btn-outline-light btn-sm">
+              🌙 الوضع الداكن
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="container my-4">
+      <h1 class="mb-3">عن الدليل</h1>
+      <div class="row g-4 mb-5">
+        <div class="col-md-4">
+          <h4>هدفنا</h4>
+          <p>
+            جمع فعاليات الجامعة في مكان واحد ليسهل على الطلاب اكتشافها والمشاركة
+            فيها.
+          </p>
+        </div>
+        <div class="col-md-4">
+          <h4>رؤيتنا</h4>
+          <p>
+            مجتمع جامعي نشط يلتقي فيه الطلاب حول الثقافة والرياضة والفنون
+            والتقنية.
+          </p>
+        </div>
+        <div class="col-md-4">
+          <h4>رسالتنا</h4>
+          <p>
+            منصة مجانية وواضحة تنشر الفعاليات بدقة وتشجع المشاركة المجتمعية.
+          </p>
+        </div>
+      </div>
+      <h3 class="mb-3">فريق العمل</h3>
+      <div class="row g-3 mb-5">
+        <div class="col-6 col-md-3 text-center">
+          <img
+            src="https://picsum.photos/seed/team0/160/160"
+            class="rounded-circle mb-2"
+            alt=""
+          />
+          <h6>Busher Quwidi</h6>
+          <small class="text-muted">مدير المشروع</small>
+        </div>
+        <div class="col-6 col-md-3 text-center">
+          <img
+            src="https://picsum.photos/seed/team1/160/160"
+            class="rounded-circle mb-2"
+            alt=""
+          />
+          <h6>عضو 2</h6>
+          <small class="text-muted">تصميم الواجهات</small>
+        </div>
+        <div class="col-6 col-md-3 text-center">
+          <img
+            src="https://picsum.photos/seed/team2/160/160"
+            class="rounded-circle mb-2"
+            alt=""
+          />
+          <h6>عضو 3</h6>
+          <small class="text-muted">برمجة JavaScript</small>
+        </div>
+        <div class="col-6 col-md-3 text-center">
+          <img
+            src="https://picsum.photos/seed/team3/160/160"
+            class="rounded-circle mb-2"
+            alt=""
+          />
+          <h6>عضو 4</h6>
+          <small class="text-muted">المحتوى والصور</small>
+        </div>
+      </div>
+      <h3 class="mb-3">السياسات</h3>
+      <div class="accordion" id="pol">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              data-bs-toggle="collapse"
+              data-bs-target="#p1"
+            >
+              كيف أقدّم فعالية؟
+            </button>
+          </h2>
+          <div id="p1" class="accordion-collapse collapse show">
+            <div class="accordion-body">
+              أرسل عنوان الفعالية وتاريخها ومكانها ووصفاً قصيراً عبر صفحة «اتصل
+              بنا».
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              data-bs-toggle="collapse"
+              data-bs-target="#p2"
+            >
+              معايير النشر
+            </button>
+          </h2>
+          <div id="p2" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              فعاليات مفتوحة للجامعة، محتوى لائق، معلومات صحيحة، وموعد واضح قبل
+              الحدث بثلاثة أيام على الأقل.
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <h5>تواصل معنا</h5>
+            <p>events@virtual-uni.example<br />+963 988 895 602</p>
+          </div>
+          <div class="col-md-6">
+            <h5>تابعنا</h5>
+            <a href="#">فيسبوك</a> · <a href="#">إنستغرام</a> ·
+            <a href="#">يوتيوب</a>
+            <p class="mt-3 small">
+              © 2026 دليل فعاليات الجامعة الافتراضية. جميع الحقوق محفوظة.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <button id="topBtn" class="btn btn-warning">⬆</button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
